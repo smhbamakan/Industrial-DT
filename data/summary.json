@@ -1,0 +1,14 @@
+{
+  "num_assets": 1000,
+  "num_actions": 500,
+  "duration_days": 90.0,
+  "num_interactions": 248563,
+  "num_trust_edges": 24975,
+  "regime_distribution": {
+    "healthy": 0.8239274151234577,
+    "degrading": 0.1643726003086418,
+    "faulty": 0.01169998456790123
+  },
+  "mean_failure_time_hours": 43.00461666666667,
+  "wall_clock_seconds": 99.16
+}

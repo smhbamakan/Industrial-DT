@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Industrial-DT: Synthetic Digital-Twin Dataset for Trust-Aware Recommendation"
+message: "If you use this dataset, please cite the companion paper."
+type: dataset
+authors:
+  - family-names: "Hosseini Bamakan"
+    given-names: "Seyed Mojtaba"
+    affiliation: "Masaryk University, Czech Republic"
+    email: "smhosseini@muni.cz"
+  - family-names: "Banaeian Far"
+    given-names: "Saeed"
+    affiliation: "Blockchain and Metaverse research lab, Iran"
+  - family-names: "Mirzabagheri"
+    given-names: "Mahboubeh"
+    affiliation: "Blockchain and Metaverse research lab, Iran"
+license: MIT
+repository-code: "https://github.com/<your-org>/industrial-dt"
+keywords:
+  - digital twin
+  - recommender systems
+  - trust-aware learning
+  - synthetic dataset
+  - federated learning
+  - graph neural networks
+preferred-citation:
+  type: article
+  title: "Digital Twin Trust-Based Recommendation Framework (DTT-RF):
+          A Multi-Layered Architecture for Intelligent Decision-Making"
+  authors:
+    - family-names: "Hosseini Bamakan"
+      given-names: "Seyed Mojtaba"
+    - family-names: "Banaeian Far"
+      given-names: "Saeed"
+    - family-names: "Mirzabagheri"
+      given-names: "Mahboubeh"
+  year: 2025

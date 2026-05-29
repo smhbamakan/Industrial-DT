@@ -1,0 +1,38 @@
+{
+  "num_assets": 1000,
+  "num_actions": 500,
+  "duration_days": 90,
+  "sample_rate_hz": 1.0,
+  "sensor_dim": 8,
+  "regime_names": [
+    "healthy",
+    "degrading",
+    "faulty"
+  ],
+  "transition_matrix": [
+    [
+      0.999,
+      0.0009,
+      0.0001
+    ],
+    [
+      0.005,
+      0.992,
+      0.003
+    ],
+    [
+      0.0,
+      0.05,
+      0.95
+    ]
+  ],
+  "weibull_k": 2.4,
+  "weibull_lambda": 720.0,
+  "interactions_per_asset_mean": 250,
+  "interactions_per_asset_std": 40,
+  "fingerprint_dim": 10,
+  "trust_edge_threshold_pct": 97.5,
+  "trust_jitter": 0.05,
+  "seed": 42,
+  "output_dir": "data"
+}
